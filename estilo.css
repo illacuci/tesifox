@@ -321,7 +321,25 @@ p {
 
 /* ------------------------------------------------------------------ Tesi y pie */
 .tesi {
+  padding-block: 0 3.5rem;
+}
+
+.contacto {
   padding-block: 0 5rem;
+}
+
+.contacto p {
+  margin-top: 0.7rem;
+  font-size: 1.1rem;
+  color: var(--suave);
+}
+
+.contacto a {
+  color: var(--zorro2);
+  font-weight: 800;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
 }
 
 .tesi p {

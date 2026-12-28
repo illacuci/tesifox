@@ -23,6 +23,9 @@
       j2x: 'Ya estamos bocetando lo que viene después de Mosaic Isles. Aparecerá primero aquí.',
       tesiT: '¿Quién es Tesi?',
       tesiX: 'Tesi es el zorrito de nuestro logo: hace mosaicos y protagoniza Mosaic Isles. El estudio lleva su nombre, y seguirá apareciendo en lo que hagamos.',
+      contactoT: 'Contacto',
+      contactoX: 'Prensa, negocios y todo lo demás:',
+      contactoS: 'Ayuda con un juego:',
       pieNota: 'Este sitio no usa cookies ni analítica.',
     },
     pt: {
@@ -44,6 +47,9 @@
       j2x: 'Já estamos rascunhando o que vem depois de Mosaic Isles. Vai aparecer aqui primeiro.',
       tesiT: 'Quem é Tesi?',
       tesiX: 'Tesi é a raposa do nosso logo: mosaicista e protagonista de Mosaic Isles. O estúdio leva o seu nome, e Tesi vai continuar aparecendo no que fizermos.',
+      contactoT: 'Contato',
+      contactoX: 'Imprensa, negócios e todo o resto:',
+      contactoS: 'Ajuda com um jogo:',
       pieNota: 'Este site não usa cookies nem análise de dados.',
     },
   };
