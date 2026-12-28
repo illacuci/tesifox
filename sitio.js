@@ -1,7 +1,7 @@
 // Sitio de Tesifox Games: idioma (inglés en el HTML; español y portugués aquí) y dirección del juego.
 (function () {
   // Dirección del sitio de Mosaic Isles: un solo lugar para cambiarla.
-  var MOSAIC_ISLES = 'https://illacuci.github.io/teselum/';
+  var MOSAIC_ISLES = 'https://mosaicisles.com/';
 
   var TEXTOS = {
     es: {
