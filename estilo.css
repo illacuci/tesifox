@@ -1,0 +1,406 @@
+/* Tesifox Games · sitio del estudio. Sin recursos externos. */
+:root {
+  --papel: #fdf6e3;
+  --papel2: #f6ecd0;
+  --tinta: #16264f;
+  --suave: #55618a;
+  --zorro: #e4572e;
+  --zorro2: #c7421c;
+  --oro: #ffc93c;
+  --azul: #16306b;
+  --c1: #2f6fed;
+  --c4: #17b890;
+  --c5: #c2389b;
+  --linea: rgba(22, 38, 79, 0.14);
+  --ancho: 1080px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: ui-rounded, 'SF Pro Rounded', 'Segoe UI Variable Display', 'Segoe UI', system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--tinta);
+  background: var(--papel);
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: clamp(2.4rem, 1.3rem + 4.4vw, 4.4rem);
+}
+
+h2 {
+  font-size: clamp(1.7rem, 1.2rem + 1.8vw, 2.4rem);
+}
+
+h3 {
+  font-size: 1.6rem;
+}
+
+p {
+  margin: 0;
+}
+
+.ancho {
+  width: min(var(--ancho), 100% - 2.5rem);
+  margin-inline: auto;
+}
+
+.saltar {
+  position: absolute;
+  left: -999px;
+  top: 0.5rem;
+  z-index: 10;
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  background: var(--tinta);
+  color: var(--papel);
+  font-weight: 700;
+}
+
+.saltar:focus {
+  left: 0.5rem;
+}
+
+:focus-visible {
+  outline: 3px solid var(--c1);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+
+/* ------------------------------------------------------------------ barra */
+.barra {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1.1rem;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  color: var(--tinta);
+  font-size: 1.3rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.marca b {
+  font-weight: 800;
+}
+
+.idiomas {
+  display: flex;
+  padding: 3px;
+  border-radius: 999px;
+  background: var(--papel2);
+  border: 1px solid var(--linea);
+}
+
+.idiomas button {
+  min-width: 2.5rem;
+  min-height: 2.1rem;
+  padding: 0 0.6rem;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--suave);
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+}
+
+.idiomas button[aria-pressed='true'] {
+  background: var(--tinta);
+  color: var(--papel);
+}
+
+/* ------------------------------------------------------------------ botones */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.2rem;
+  padding: 0.6rem 1.5rem;
+  border-radius: 16px;
+  background: var(--zorro);
+  color: #fff;
+  font-weight: 800;
+  font-size: 1.05rem;
+  text-decoration: none;
+  box-shadow: 0 5px 0 var(--zorro2);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 0 var(--zorro2);
+}
+
+.btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 var(--zorro2);
+}
+
+.btn.linea {
+  background: none;
+  color: var(--tinta);
+  border: 2px solid var(--tinta);
+  box-shadow: none;
+}
+
+.btn.linea:hover {
+  background: var(--tinta);
+  color: var(--papel);
+  box-shadow: none;
+}
+
+/* ------------------------------------------------------------------ héroe */
+.heroe {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 2.5rem;
+  align-items: center;
+  padding-block: 3.5rem 5rem;
+}
+
+.ceja {
+  margin-bottom: 1rem;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--zorro2);
+}
+
+.bajada {
+  margin: 1.3rem 0 2rem;
+  max-width: 34rem;
+  font-size: 1.2rem;
+  color: var(--suave);
+}
+
+.heroeArte {
+  position: relative;
+  justify-self: center;
+  width: min(380px, 100%);
+}
+
+.heroeArte img {
+  position: relative;
+  border-radius: 50%;
+  box-shadow: 0 24px 50px rgba(22, 38, 79, 0.28);
+}
+
+/* Las teselas que acompañan a Tesi. */
+.tesela {
+  position: absolute;
+  width: var(--l);
+  aspect-ratio: 1;
+  border-radius: 22%;
+  background: var(--c);
+  transform: rotate(var(--g));
+  box-shadow: inset 0 -7px 0 rgba(0, 0, 0, 0.18), inset 0 6px 0 rgba(255, 255, 255, 0.3), 0 10px 18px rgba(22, 38, 79, 0.18);
+}
+
+.t1 { --c: var(--c1); --l: 74px; --g: -14deg; left: -9%; top: 6%; }
+.t2 { --c: var(--oro); --l: 54px; --g: 16deg; right: -6%; top: -3%; }
+.t3 { --c: var(--c4); --l: 62px; --g: 10deg; right: -10%; bottom: 12%; }
+.t4 { --c: var(--c5); --l: 46px; --g: -20deg; left: -4%; bottom: 0; }
+
+/* ------------------------------------------------------------------ juegos */
+.juegos {
+  padding-block: 1rem 4.5rem;
+}
+
+.rejilla {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  gap: 1.4rem;
+  margin-top: 1.8rem;
+}
+
+.juego {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 24px;
+  background: #fff;
+  border: 1px solid var(--linea);
+  box-shadow: 0 14px 34px rgba(22, 38, 79, 0.1);
+}
+
+.juegoFoto img {
+  width: 100%;
+}
+
+.juegoTexto {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  padding: 1.6rem 1.7rem 1.8rem;
+}
+
+.juegoTexto p {
+  color: var(--suave);
+}
+
+.juegoTexto .estado {
+  align-self: flex-start;
+  padding: 0.2rem 0.8rem;
+  border-radius: 999px;
+  background: #e0f6ee;
+  color: #0b6b53;
+  font-size: 0.85rem;
+  font-weight: 800;
+}
+
+.juegoTexto .plataformas {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--tinta);
+}
+
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 0.6rem;
+}
+
+.juego.proximo {
+  align-items: center;
+  justify-content: center;
+  padding-top: 1.6rem;
+  background: var(--papel2);
+  border-style: dashed;
+  border-width: 2px;
+  box-shadow: none;
+}
+
+.juego.proximo img {
+  width: 170px;
+}
+
+.juego.proximo .estado {
+  background: #fff;
+  color: var(--zorro2);
+}
+
+/* ------------------------------------------------------------------ Tesi y pie */
+.tesi {
+  padding-block: 0 5rem;
+}
+
+.tesi p {
+  margin-top: 0.9rem;
+  max-width: 44rem;
+  font-size: 1.15rem;
+  color: var(--suave);
+}
+
+.pie {
+  padding-block: 1.8rem 2.4rem;
+  border-top: 1px solid var(--linea);
+  font-size: 0.95rem;
+  color: var(--suave);
+}
+
+.pieCaja {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+}
+
+/* ------------------------------------------------------------------ pantallas chicas */
+@media (max-width: 860px) {
+  .heroe {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    padding-block: 2rem 3.5rem;
+    text-align: center;
+  }
+
+  .heroeArte {
+    order: -1;
+    width: min(250px, 66%);
+  }
+
+  .bajada {
+    margin-inline: auto;
+  }
+
+  .rejilla {
+    grid-template-columns: 1fr;
+  }
+
+  .tesela {
+    scale: 0.7;
+  }
+}
+
+@media (max-width: 560px) {
+  body {
+    font-size: 1rem;
+  }
+
+  .marca {
+    font-size: 1.1rem;
+  }
+
+  .heroe .btn,
+  .botones .btn {
+    width: 100%;
+  }
+
+  .bajada {
+    font-size: 1.08rem;
+  }
+
+  .juegoTexto {
+    padding: 1.3rem 1.2rem 1.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .btn {
+    transition: none;
+  }
+}
