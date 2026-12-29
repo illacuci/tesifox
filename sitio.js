@@ -26,6 +26,7 @@
       contactoT: 'Contacto',
       contactoX: 'Prensa, negocios y todo lo demás:',
       contactoS: 'Ayuda con un juego:',
+      contactoR: 'Síguenos:',
       pieNota: 'Este sitio no usa cookies ni analítica.',
     },
     pt: {
@@ -50,6 +51,7 @@
       contactoT: 'Contato',
       contactoX: 'Imprensa, negócios e todo o resto:',
       contactoS: 'Ajuda com um jogo:',
+      contactoR: 'Siga-nos:',
       pieNota: 'Este site não usa cookies nem análise de dados.',
     },
   };
